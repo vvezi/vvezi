@@ -6,7 +6,7 @@
   <title>vvezi</title>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="/styles.css">
-  <script defer src="repos.js"></script>
+  <script defer src="/repos.js?v=2"></script>
 </head>
 <body>
   <header><h1>Hi, I'm vvezi!</h1></header>
@@ -14,8 +14,21 @@
     <section id="home">
       <h2>Projects</h2>
       <p>Some of the projects I've made or contributed to.</p>
-      <div id="projects"></div>
-      <p id="status" role="status">Loading projects…</p>
+      <div id="projects">
+        <a class="card" href="https://github.com/vvezi/vvezi" target="_blank" rel="noopener noreferrer">
+          <div class="heading">
+            <img src="https://avatars.githubusercontent.com/u/372538687?v=4" width="22" height="22" alt="">
+            <strong>vvezi <span>/</span> <b>vvezi</b></strong>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6-9 9m-1-9H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg>
+          </div>
+          <div class="description">source for my personal portfolio</div>
+          <div class="meta">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.9 6 6.6.9-4.8 4.7 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5-4.8-4.7 6.6-.9Z"/></svg>
+            <span>—</span><span class="language">CSS</span>
+          </div>
+        </a>
+      </div>
+      <p id="status" role="status"></p>
     </section>
     <section class="socials">
       <h2>Socials</h2>
@@ -48,19 +61,6 @@
       </label>
     </section>
   </main>
-  <template id="project">
-    <a class="card" target="_blank" rel="noopener noreferrer">
-      <div class="heading">
-        <img width="22" height="22" alt="">
-        <strong>vvezi <span>/</span> <b></b></strong>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6-9 9m-1-9H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg>
-      </div>
-      <div class="description"></div>
-      <div class="meta">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.9 6 6.6.9-4.8 4.7 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5-4.8-4.7 6.6-.9Z"/></svg>
-        <span></span><span class="language"></span>
-      </div>
-    </a>
-  </template>
+
 </body>
 </html>
