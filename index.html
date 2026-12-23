@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>vvezi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="repos.js"></script>
+</head>
+<body>
+  <header><h1>Hi, I'm vvezi!</h1></header>
+  <main>
+    <section id="home">
+      <h2>Projects</h2>
+      <p>Some of the projects I've made or contributed to.</p>
+      <div id="projects"></div>
+      <p id="status" role="status">Loading projects…</p>
+    </section>
+    <section class="socials">
+      <h2>Socials</h2>
+      <p>Where you can find me online.</p>
+      <div class="social-links">
+        <a href="https://discord.com/users/830145629833134111" target="_blank" rel="noopener noreferrer">
+          <img src="/icons/discord.svg" width="17" height="17" alt="">Discord
+        </a>
+        <a href="https://github.com/vvezi" target="_blank" rel="noopener noreferrer">
+          <img src="/icons/github.svg" width="17" height="17" alt="">GitHub
+        </a>
+        <a href="https://gitlab.com/vvezi" target="_blank" rel="noopener noreferrer">
+          <img src="/icons/gitlab.svg" width="17" height="17" alt="">GitLab
+        </a>
+        <a href="https://x.com/vvezi2" target="_blank" rel="noopener noreferrer">
+          <img src="/icons/x.svg" width="17" height="17" alt="">X
+        </a>
+      </div>
+    </section>
+    <section class="skills">
+      <h2>Skills</h2>
+      <label>C++ <span>35%</span>
+        <progress style="--color: #f34b7d" max="100" value="35"></progress>
+      </label>
+      <label>Swift <span>50%</span>
+        <progress style="--color: #f05138" max="100" value="50"></progress>
+      </label>
+      <label>HTML + CSS <span>30%</span>
+        <progress style="--color: #663399" max="100" value="30"></progress>
+      </label>
+    </section>
+  </main>
+  <template id="project">
+    <a class="card" target="_blank" rel="noopener noreferrer">
+      <div class="heading">
+        <img width="22" height="22" alt="">
+        <strong>vvezi <span>/</span> <b></b></strong>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6-9 9m-1-9H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg>
+      </div>
+      <div class="description"></div>
+      <div class="meta">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.9 6 6.6.9-4.8 4.7 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5-4.8-4.7 6.6-.9Z"/></svg>
+        <span></span><span class="language"></span>
+      </div>
+    </a>
+  </template>
+</body>
+</html>
